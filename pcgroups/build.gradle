@@ -32,7 +32,7 @@ repositories {
 }
 
 dependencies {
-    api 'io.nats:jnats:2.26.2'
+    api 'io.nats:jnats:2.27.0'
     api 'org.jspecify:jspecify:1.0.0'
 
     testImplementation 'io.nats:jnats-server-runner:4.0.2'

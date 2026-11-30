@@ -22,5 +22,5 @@ repositories {
 }
 
 dependencies {
-    implementation 'io.nats:jnats:2.26.2'
+    implementation 'io.nats:jnats:2.27.0'
 }
