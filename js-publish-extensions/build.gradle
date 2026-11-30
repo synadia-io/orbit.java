@@ -48,7 +48,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'io.nats:jnats:2.26.2'
+    implementation 'io.nats:jnats:2.27.0'
     implementation 'io.synadia:retrier:0.2.1'
 
     testImplementation 'io.nats:jnats-server-runner:4.0.2'

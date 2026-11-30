@@ -44,7 +44,7 @@ dependencies {
     implementation 'io.nats:jnats-server-runner:4.0.2'
 
     // this is only for the example and the uber jar won't include it
-    implementation 'io.nats:jnats:2.26.2'
+    implementation 'io.nats:jnats:2.27.0'
 
     testImplementation 'commons-codec:commons-codec:1.18.0'
     testImplementation 'org.junit.jupiter:junit-jupiter:5.14.1'
